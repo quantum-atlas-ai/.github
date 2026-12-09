@@ -15,17 +15,23 @@
 
 **QuantumAtlas** formalizes quantum computing and quantum information in [Lean 4](https://lean-lang.org/): foundational mathematical structures, core algorithmic primitives, and the theorems and complexity analyses of representative papers. The core library, [Qatlib](https://github.com/quantum-atlas-ai/qatlib), is built on [`mathlib4`](https://github.com/leanprover-community/mathlib4) and [`Physlib`](https://github.com/leanprover-community/physlib). Alongside it, the organization hosts research metadata, engineering tooling, and formalizations maintained as separate research-line repositories.
 
-## 仓库 · Repositories
+## 基础设施类 · Infrastructure
 
 | 仓库 / Repository | 简介 / Description |
 | --- | --- |
 | [qatlib](https://github.com/quantum-atlas-ai/qatlib) | 基于 Lean 4 的量子计算与量子信息形式化数学库（核心库）<br>*The core library: a Lean 4 formal library for quantum computing and quantum information*<br>[API 文档](https://quantum-atlas-ai.github.io/qatlib/) · [API docs](https://quantum-atlas-ai.github.io/qatlib/) |
 | [qatlib-metadata](https://github.com/quantum-atlas-ai/qatlib-metadata) | Qatlib 的结构化数学研究索引：论文原文的数学声明、可复用的 Lean 定理与整篇论文的覆盖情况<br>*Structured research metadata for Qatlib: mathematical claims from source papers, reusable Lean theorems, and per-paper coverage*<br>[设计与工具文档](https://quantum-atlas-ai.github.io/qatlib-metadata/) · [Design & tooling docs](https://quantum-atlas-ai.github.io/qatlib-metadata/) |
 | [qatlib-tools](https://github.com/quantum-atlas-ai/qatlib-tools) | Qatlib 的工程手册与可复用 Lean 工具（`qatlib-env`、`qatlib-retrieve`、`qatlib-forge`），也可用于其他 Lean 4 项目<br>*Engineering handbook and reusable Lean tooling for Qatlib (`qatlib-env`, `qatlib-retrieve`, `qatlib-forge`); also usable in other Lean 4 projects*<br>[在线手册](https://quantum-atlas-ai.github.io/qatlib-tools/) · [Handbook](https://quantum-atlas-ai.github.io/qatlib-tools/) |
+| [OracqVerify](https://github.com/quantum-atlas-ai/OracqVerify) | Oracq RIR 程序的 Lean 验证，含基于 Qatlib 的正确性与资源定理<br>*Lean verification for Oracq RIR programs, with Qatlib correctness and resource theorems* |
+
+## 研究类 · Research
+
+| 仓库 / Repository | 简介 / Description |
+| --- | --- |
 | [quantum-fluid-advantage](https://github.com/quantum-atlas-ai/quantum-fluid-advantage) | 量子流体优势研究线的 Lean 4 形式化<br>*Lean 4 formalizations for the quantum fluid advantage research line* |
 | [quantum-machine-learning](https://github.com/quantum-atlas-ai/quantum-machine-learning) | 量子机器学习研究线的 Lean 4 形式化<br>*Lean 4 formalizations for the quantum machine learning research line* |
-| [OracqVerify](https://github.com/quantum-atlas-ai/OracqVerify) | Oracq RIR 程序的 Lean 验证，含基于 Qatlib 的正确性与资源定理<br>*Lean verification for Oracq RIR programs, with Qatlib correctness and resource theorems* |
 | [armillary-lean](https://github.com/quantum-atlas-ai/armillary-lean) | Armillary 量子 LDPC 码具体实例的 Lean 形式化<br>*Lean formalization of concrete Armillary quantum LDPC code instances* |
+| [NoFourMUBLean](https://github.com/quantum-atlas-ai/NoFourMUBLean) | 六维互无偏基问题的 Lean 形式化与证书重放。**研究进行中**：尚未完成四组基的排除，已明确最终定理的剩余证书义务与 M1–M3 路线<br>*Lean formalization and certificate replay for the six-dimensional mutually unbiased bases problem. **Work in progress**: the exclusion of four bases is not complete; the remaining certificate obligations and M1–M3 roadmap are documented*<br>[进度与后续义务](https://github.com/quantum-atlas-ai/NoFourMUBLean#并行开发计划) · [Status & next steps](https://github.com/quantum-atlas-ai/NoFourMUBLean#并行开发计划) |
 
 ## 使用与贡献 · Use & contribute
 
